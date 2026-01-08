@@ -1,0 +1,37 @@
+output_base_path: "Data"
+error_base_path: "Error"
+input_base: "Domains.txt"
+chromedriver_path: "chromedriver.exe"
+ipinfo_token: "c5837b8b7fc6f0"
+error_base: "Error.txt"
+API_KEY: "AIzaSyDX0hpZxY-Br33kfRGttuNu39NC0nO_pC8"
+
+#Các model
+model_repo: "Model"
+preprocessor_path: "quadra_preprocessor.pkl"
+xg_base: "xgboost_model.json"
+lgbm_base: "lightgbm_model.txt"
+quadrakill: "ckpt_Emb_Normal.pt"
+device: "cpu"
+
+#Cấu hình driver
+driver:
+  headless: true
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.212 Safari/537.36"
+  log_level: 3
+#Cấu hình scraper
+selenium_timeout: 3
+scroll_pauses: 2
+scroll_delay: 0.3
+retry_delay: 2
+max_retries: 3
+page_load_delay: 1
+batch_size: 16
+domains_per_driver: 4
+max_workers: 8
+#time out mặc định của selenium là 120s, giảm đi cho nhanh
+page_load_timeout: 30
+
+#Cấu hình cho emb
+max_token: 8000
+tokenizer_encoding: cl100k_base
